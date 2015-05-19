@@ -10,7 +10,7 @@
        * It uses **MYSQL** as the under lying data source.  This could be changed in :
                     `src/main/resources/META-INF/persistence.xml`
 
-       * If we are going to use the default data source then we need to have the data source configured in the Application Server.  The name of the Data Source should be **UnicoDS**.  The full path of the Data Source should be `java:jboss/datasources/UnicoDS`
+       * If we are going to use the default data source then we need to have the data source configured in the Application Server.  The name of the Data Source should be **UnicoDS**.  The JNDI name of the Data Source should be `java:jboss/datasources/UnicoDS`
 
   * The JMS Queue
 
