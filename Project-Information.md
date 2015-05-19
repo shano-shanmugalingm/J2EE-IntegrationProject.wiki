@@ -1,4 +1,4 @@
-# J2EE-Integration Project Exercise
+# JEE-Integration Project Exercise
 
 **Pre-requisites**
 
